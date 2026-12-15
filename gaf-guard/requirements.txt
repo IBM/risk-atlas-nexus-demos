@@ -191,7 +191,7 @@ pyarrow==23.0.0
 pycparser==3.0
 pydantic==2.12.5
 pydantic-extra-types==2.11.0
-pydantic-settings==2.12.0
+pydantic-settings==2.14.2
 pydantic_core==2.41.5
 pydeck==0.9.1
 pyfiglet==1.0.4
