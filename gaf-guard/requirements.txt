@@ -118,7 +118,7 @@ jupyter_core==5.9.1
 kiwisolver==1.4.9
 langgraph==1.0.7
 langgraph-api==0.7.9
-langgraph-checkpoint==4.0.0
+langgraph-checkpoint==4.1.1
 langgraph-cli==0.4.12
 langgraph-prebuilt==1.0.7
 langgraph-runtime-inmem==0.23.1
