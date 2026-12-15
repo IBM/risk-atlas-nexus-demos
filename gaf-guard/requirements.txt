@@ -63,7 +63,7 @@ fastapi-cli==0.0.20
 fastapi-cloud-cli==0.11.0
 fastar==0.8.0
 favicon==0.7.0
-filelock==3.20.3
+filelock==4.3.0
 fonttools==4.61.1
 forbiddenfruit==0.1.4
 fqdn==1.5.1
