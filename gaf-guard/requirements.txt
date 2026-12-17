@@ -293,7 +293,7 @@ uuid_utils==0.14.0
 uvicorn==0.35.0
 uvloop==0.22.1
 validators==0.35.0
-virtualenv==20.36.1
+virtualenv==21.14.13
 watchdog==6.0.0
 watchfiles==1.1.1
 wcwidth==0.5.0
