@@ -235,7 +235,7 @@ safetensors==0.7.0
 scikit-learn==1.8.0
 scipy==1.17.1
 sentry-sdk==2.50.0
-setuptools==80.10.2
+setuptools==84.1.0
 shellingham==1.5.4
 ShExJSG==0.8.2
 six==1.17.0
