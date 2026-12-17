@@ -198,7 +198,7 @@ pyfiglet==1.0.4
 Pygments==2.19.2
 PyJSG==0.11.10
 PyJWT==2.15.0
-pymdown-extensions==10.21
+pymdown-extensions==11.0.1
 pyOpenSSL==25.3.0
 pyparsing==3.3.2
 PyShEx==0.8.1
