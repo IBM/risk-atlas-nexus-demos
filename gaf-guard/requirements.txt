@@ -122,7 +122,7 @@ langgraph-checkpoint==4.1.1
 langgraph-cli==0.4.12
 langgraph-prebuilt==1.0.7
 langgraph-runtime-inmem==0.23.1
-langgraph-sdk==0.3.3
+langgraph-sdk==0.4.6
 langsmith==0.8.18
 linkml==1.9.6
 linkml-runtime==1.9.5
